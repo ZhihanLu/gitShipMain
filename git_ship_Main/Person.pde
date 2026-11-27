@@ -18,7 +18,7 @@ class Person {
   Letter[] display = { _a, _b, _c };
   
   Person(){
-    SetIdentity(2);
+    SetIdentity(1);
   }
   
   void SetIdentity(int i){
@@ -204,9 +204,9 @@ class Person {
     //12 $ per line, 4 lines max --> 48 character message
     //+40 in y for each line at font 4
     fill(shirt);
-    Font.draw(320, 50, 4, _a, _l, _a, _s, _comma, _space, _t, _h, _e);
-    Font.draw(320, 90, 4, _c, _a, _k, _e, _space, _i, _s, _space, _a, _space);
-    Font.draw(320, 130, 4, _l, _i, _e, _exclam, _space, _w, _h, _a, _t);
-    Font.draw(320, 170, 4, _w, _i, _l, _l, _space, _w, _e, _space, _d, _o, _exclam);
+    Font.draw(320, 50, 4, _h, _e, _r, _e, _space, _o, _n, _space, _m, _a, _n, _y);
+    Font.draw(320, 90, 4, _m, _o, _o, _n, _s, _space, _w, _e, _space, _d, _o);
+    Font.draw(320, 130, 4, _m, _a, _n, _y, _space, _t, _h, _i, _n, _g, _s);
+    Font.draw(320, 170, 4, _w, _i, _t, _h, _space, _m, _o, _o, _n, _s, _period);
   }
 }
